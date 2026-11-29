@@ -105,9 +105,9 @@ A modernized web presence for a forensic engineering firm. Accessibility-first, 
 
 ## Latest articles
 
-- [Four-Week Context Reset: Recover Focus After an Interrupt-Heavy Sprint](https://brandonperfetti.com/articles/four-week-context-reset) · Sep 2026
-- [Your Runbook Is Rotting. Teach It to an Agent Instead.](https://brandonperfetti.com/articles/runbooks-to-agent-skills) · Aug 2026
-- [The Cheapest Database Migration Is the One You Do Before Production Exists](https://brandonperfetti.com/articles/from-neon-to-supabase) · Aug 2026
+- [Deep work when your job is reviewing agent output](https://brandonperfetti.com/articles/deep-work-reviewing-agent-output) · Nov 2026
+- [An agent naming the next step is not an agent taking it](https://brandonperfetti.com/articles/an-agent-naming-the-next-step) · Nov 2026
+- [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
 
 More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
@@ -250,9 +250,9 @@ Each link opens the certificate itself. The full set is on [LinkedIn](https://ww
 
 **Recently merged**
 
-- **bp-portfolio**: [feat(consent): hold the automatic Analytics grant in memory only (#375, option C)](https://github.com/brandonperfetti/bp-portfolio/pull/484) · Nov 2026
-- **bp-portfolio**: [fix: cap prose at a 65ch reading measure](https://github.com/brandonperfetti/bp-portfolio/pull/482) · Nov 2026
-- **bp-portfolio**: [feat(scripts): publish → sitemap → unpublish freshness probe (REST and MCP)](https://github.com/brandonperfetti/bp-portfolio/pull/473) · Nov 2026
+- **agent-working-agreements**: [release: require focused local checks and request capability restoration](https://github.com/brandonperfetti/agent-working-agreements/pull/333) · Nov 2026
+- **bp-portfolio**: [Redact email addresses from browser Sentry telemetry](https://github.com/brandonperfetti/bp-portfolio/pull/487) · Nov 2026
+- **bp-portfolio**: [Release BP Portfolio consent, CMS and reader updates](https://github.com/brandonperfetti/bp-portfolio/pull/486) · Nov 2026
 
 <details>
 <summary>View stats</summary>
