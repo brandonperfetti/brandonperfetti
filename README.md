@@ -250,9 +250,9 @@ Each link opens the certificate itself. The full set is on [LinkedIn](https://ww
 
 **Recently merged**
 
-- **agent-working-agreements**: [release: require focused local checks and request capability restoration](https://github.com/brandonperfetti/agent-working-agreements/pull/333) · Nov 2026
-- **bp-portfolio**: [Redact email addresses from browser Sentry telemetry](https://github.com/brandonperfetti/bp-portfolio/pull/487) · Nov 2026
-- **bp-portfolio**: [Release BP Portfolio consent, CMS and reader updates](https://github.com/brandonperfetti/bp-portfolio/pull/486) · Nov 2026
+- **agent-working-agreements**: [Report shared store inventory and require folder closeout (#326)](https://github.com/brandonperfetti/agent-working-agreements/pull/337) · Nov 2026
+- **bp-portfolio**: [feat(cms): drafts-only agent role for CMS accounts and their keys](https://github.com/brandonperfetti/bp-portfolio/pull/497) · Nov 2026
+- **bp-portfolio**: [chore(deps): upgrade Payload to 3.94.2](https://github.com/brandonperfetti/bp-portfolio/pull/508) · Nov 2026
 
 <details>
 <summary>View stats</summary>
