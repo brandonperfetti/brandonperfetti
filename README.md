@@ -250,9 +250,9 @@ Each link opens the certificate itself. The full set is on [LinkedIn](https://ww
 
 **Recently merged**
 
-- **agent-working-agreements**: [Release the OpenClaw native patch fix (#344)](https://github.com/brandonperfetti/agent-working-agreements/pull/346) · Dec 2026
-- **agent-working-agreements**: [fix(openclaw): judge a whole native Codex patch as text (#344)](https://github.com/brandonperfetti/agent-working-agreements/pull/345) · Dec 2026
-- **bp-portfolio**: [fix(pages): keep a child's pending draft out of a published move](https://github.com/brandonperfetti/bp-portfolio/pull/517) · Dec 2026
+- **bp-portfolio**: [Release BP Portfolio contact labels, career-first Corvus and no-overwrite uploads](https://github.com/brandonperfetti/bp-portfolio/pull/532) · Dec 2026
+- **bp-portfolio**: [feat(corvus): rank work history first for career-intent questions](https://github.com/brandonperfetti/bp-portfolio/pull/529) · Dec 2026
+- **bp-portfolio**: [feat(corvus): allowlist alchemist-ui, claude-skills and build summaries (#193)](https://github.com/brandonperfetti/bp-portfolio/pull/530) · Dec 2026
 
 <details>
 <summary>View stats</summary>
