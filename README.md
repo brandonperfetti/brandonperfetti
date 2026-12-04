@@ -250,9 +250,9 @@ Each link opens the certificate itself. The full set is on [LinkedIn](https://ww
 
 **Recently merged**
 
+- **bp-portfolio**: [Release v2026.12.03 — Media upload safeguards](https://github.com/brandonperfetti/bp-portfolio/pull/545) · Dec 2026
+- **bp-portfolio**: [fix(media): refuse an access-enforced create from a URL before any fetch](https://github.com/brandonperfetti/bp-portfolio/pull/544) · Dec 2026
 - **bp-portfolio**: [Release BP Portfolio contact labels, career-first Corvus and no-overwrite uploads](https://github.com/brandonperfetti/bp-portfolio/pull/532) · Dec 2026
-- **bp-portfolio**: [feat(corvus): rank work history first for career-intent questions](https://github.com/brandonperfetti/bp-portfolio/pull/529) · Dec 2026
-- **bp-portfolio**: [feat(corvus): allowlist alchemist-ui, claude-skills and build summaries (#193)](https://github.com/brandonperfetti/bp-portfolio/pull/530) · Dec 2026
 
 <details>
 <summary>View stats</summary>
