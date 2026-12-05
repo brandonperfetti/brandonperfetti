@@ -1,6 +1,6 @@
 
 
-[![Abstract banner artwork linking to brandonperfetti.com](https://github.com/brandonperfetti/brandonperfetti/raw/master/assets/header-banner.png)](https://brandonperfetti.com)
+[![Four lines in charcoal, teal and sage cross and merge into one teal line. Links to brandonperfetti.com](https://github.com/brandonperfetti/brandonperfetti/raw/master/assets/header-banner.png)](https://brandonperfetti.com)
 
 <h1 align="center">Brandon Perfetti</h1>
 
