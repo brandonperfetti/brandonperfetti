@@ -105,9 +105,9 @@ A modernized web presence for a forensic engineering firm. Accessibility-first, 
 
 ## Latest articles
 
+- [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
 - [Deep work when your job is reviewing agent output](https://brandonperfetti.com/articles/deep-work-reviewing-agent-output) · Nov 2026
 - [An agent naming the next step is not an agent taking it](https://brandonperfetti.com/articles/an-agent-naming-the-next-step) · Nov 2026
-- [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
 
 More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
@@ -250,9 +250,9 @@ Each link opens the certificate itself. The full set is on [LinkedIn](https://ww
 
 **Recently merged**
 
-- **bp-portfolio**: [Release v2026.12.03 — Media upload safeguards](https://github.com/brandonperfetti/bp-portfolio/pull/545) · Dec 2026
-- **bp-portfolio**: [fix(media): refuse an access-enforced create from a URL before any fetch](https://github.com/brandonperfetti/bp-portfolio/pull/544) · Dec 2026
-- **bp-portfolio**: [Release BP Portfolio contact labels, career-first Corvus and no-overwrite uploads](https://github.com/brandonperfetti/bp-portfolio/pull/532) · Dec 2026
+- **agent-working-agreements**: [Release the Codex and OpenClaw follow-through guidance](https://github.com/brandonperfetti/agent-working-agreements/pull/349) · Dec 2026
+- **agent-working-agreements**: [docs(clients): advance ready authorized work (#347)](https://github.com/brandonperfetti/agent-working-agreements/pull/348) · Dec 2026
+- **bp-portfolio**: [Release v2026.12.04 — Dependency security updates](https://github.com/brandonperfetti/bp-portfolio/pull/547) · Dec 2026
 
 <details>
 <summary>View stats</summary>
