@@ -122,38 +122,6 @@ Each link opens the certificate itself. The full list is on [LinkedIn](https://w
 
 </details>
 
-## Completed courses
-
-<details>
-<summary>Courses completed, by platform (click to expand)</summary>
-
-**AI Hero**
-
-- [AI Coding for Real Engineers](https://www.aihero.dev/) (cohort)
-- [Claude Code for Real Engineers](https://www.aihero.dev/)
-- [AI Coding Crash Course](https://www.aihero.dev/)
-- [AI SDK v6 Crash Course](https://www.aihero.dev/)
-- [Build Your Own AI Personal Assistant in TypeScript](https://www.aihero.dev/)
-
-**Epic Web and Epic AI**
-
-- [Epic Web](https://www.epicweb.dev/): full-stack foundations, forms, data modeling, authentication, testing, Figma to Tailwind
-- [Master the Model Context Protocol](https://www.epicai.pro/)
-- [Epic React](https://www.epicreact.dev/)
-- [Testing JavaScript](https://testingjavascript.com/)
-
-**Testing Accessibility**
-
-- [Testing Accessibility](https://testingaccessibility.com/): the six workshops, foundations through automated testing
-
-**JS Mastery and Shift Nudge**
-
-- [The Complete Next.js Testing Course](https://www.jsmastery.com/)
-- [Database Mastery: SQL to Prisma](https://www.jsmastery.com/)
-- [Interface Design](https://shiftnudge.com/)
-
-</details>
-
 ## Latest articles
 
 - [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
