@@ -76,7 +76,7 @@ An interactive, macOS-inspired portfolio with windows, a dock and a menu bar: a 
 
 ## Selected professional development
 
-- **MEGA Developer**, MEGA.dev · Nov 2026. A four-week cohort program in agentic systems and software delivery.
+- [MEGA Developer](https://hq.mega.dev/certificates/517f29e20b5c90), MEGA.dev · Nov 2026. A four-week cohort program in agentic systems and software delivery.
 - [AI Coding Crash Course](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1790404889/bp-portfolio/certificates/certificate-ai-coding-crash-course_ng2utj.png), AIHero.dev · Sep 2026
 - [Claude Code for Real Engineers](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1775751727/bp-portfolio/certificates/certificate-claude-code-for-real-engineers-2026-04_ckhivl.png), AIHero.dev · Apr 2026
 - [Master the Model Context Protocol (MCP)](https://res.cloudinary.com/epic-web/image/upload/v1762115259/certificate/8414cfa5-7b49-4e55-a96a-086fa37d18a2/master-mcp.png), EpicAI.pro · Nov 2025
@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **brandonperfetti**: [content: link the MEGA Developer certificate](https://github.com/brandonperfetti/brandonperfetti/pull/18) · Dec 2026
 - **brandonperfetti**: [Release: profile refresh and branch protection record](https://github.com/brandonperfetti/brandonperfetti/pull/17) · Dec 2026
 - **brandonperfetti**: [Record the integration profile on master and develop (#4)](https://github.com/brandonperfetti/brandonperfetti/pull/16) · Dec 2026
-- **brandonperfetti**: [Refresh the profile for senior agentic engineering (#11–#14)](https://github.com/brandonperfetti/brandonperfetti/pull/15) · Dec 2026
 
 <details>
 <summary>View stats</summary>
