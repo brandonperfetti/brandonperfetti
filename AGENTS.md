@@ -51,13 +51,23 @@ renaming the default branch breaks the card silently (the URLs 404 and no test f
 
 ## Branch protection
 
-Protection for `master` on this repository is decided in
-[brandonperfetti/brandonperfetti#4](https://github.com/brandonperfetti/brandonperfetti/issues/4):
-the README workflow commits regenerated files to `master` on a daily schedule, which the working
-agreements' release profile would block. Nothing here pre-empts that decision; read the issue
-before applying any profile. One fact it needs: the workflow pushes with `GITHUB_TOKEN`, and GitHub
-starts no workflow runs for such pushes, so the bot's commits on `master` and `develop` never get a
-`test` run, and a required status check would never report for them.
+**Both `master` and `develop` carry the integration profile, on purpose**
+([#4](https://github.com/brandonperfetti/brandonperfetti/issues/4), applied 2026-12-05 with the
+`branch-protection` skill: one repository ruleset per branch, `deletion` and `non_fast_forward`,
+no bypass actor, no pull-request rule, no required status check).
+
+This is an exception to the working agreements, which give `master` the release profile. It exists
+because the README workflow pushes regenerated output straight to `master` every day. A PR rule
+would block that push, and a required check could never report for it: the workflow pushes with
+`GITHUB_TOKEN`, and GitHub starts no workflow runs for such pushes. A release profile with an
+Actions bypass actor was rejected, because it would claim a guarantee the repo does not enforce.
+
+The exception is safe because the workflow's push is bounded. It stages exactly three paths
+(`README.md`, `assets/github-stats-light.svg`, `assets/github-stats-dark.svg`) and cannot reach
+`README.template.md`, `index.js` or anything else. Everything a person writes still goes feature
+branch → PR into `develop` → `develop → master` PR, which Brandon merges. Re-check with
+`branch_protection.py audit brandonperfetti/brandonperfetti --integration <branch> --release none`
+for each branch; the default audit scores `master` as a release branch and fails it by design.
 
 ## Release
 

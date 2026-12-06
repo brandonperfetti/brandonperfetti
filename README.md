@@ -1,188 +1,96 @@
-[![brandonperfetti.com](https://github.com/brandonperfetti/brandonperfetti/raw/master/assets/header-banner.png)](https://brandonperfetti.com)
+
+
+[![Four lines in charcoal, teal and sage cross and merge into one teal line. Links to brandonperfetti.com](https://github.com/brandonperfetti/brandonperfetti/raw/master/assets/header-banner.png)](https://brandonperfetti.com)
 
 <h1 align="center">Brandon Perfetti</h1>
 
-<p align="center">AI-augmented software and product engineer · agent pipelines run under a written harness · the Next.js and TypeScript products they ship</p>
+<p align="center">Senior Software Engineer · Agentic Development &amp; AI-Augmented Delivery · React &amp; TypeScript</p>
 
 <div align="center">
 
 [![Portfolio: brandonperfetti.com](https://img.shields.io/badge/brandonperfetti.com-Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://brandonperfetti.com)
-[![How I work](https://img.shields.io/badge/How_I_work-the_pipeline_and_the_rules-7c3aed?style=flat)](https://brandonperfetti.com/how-i-work)
-[![GitHub commit dashboard](https://img.shields.io/badge/Dashboard-github.brandonperfetti.com-181717?style=flat&logo=github&logoColor=white)](https://github.brandonperfetti.com)
+[![How I work](https://img.shields.io/badge/How_I_work-brandonperfetti.com-0F766E?style=flat)](https://brandonperfetti.com/how-i-work)
+[![Build dashboard: build.brandonperfetti.com](https://img.shields.io/badge/Build-build.brandonperfetti.com-181717?style=flat&logo=github&logoColor=white)](https://build.brandonperfetti.com)
 [![LinkedIn: brandonperfetti](https://img.shields.io/badge/LinkedIn-brandonperfetti-0A66C2?style=flat)](https://www.linkedin.com/in/brandonperfetti)
-[![Profile views](https://komarev.com/ghpvc/?username=brandonperfetti&style=flat&color=7c3aed)](https://github.com/brandonperfetti)
 
 </div>
 
-I lead the frontend of a multi-tenant real-estate platform: Next.js and TypeScript sites on one shared component package, each with its own headless CMS. Most of that work is delivered through AI agents running under a written harness. The agents write code; the deciding happens first, and it happens on paper.
+I’m a senior software engineer with a frontend foundation and full-stack experience across SaaS platforms, data integrations, and developer tooling. I lead frontend engineering for a multi-tenant real-estate platform and build agentic development workflows with Claude Code, Codex, and MCP integrations.
+
+My work combines React and TypeScript architecture with scoped implementation, reusable skills, independent review, and CI checks. I’m interested in agent-enabled products, developer tools, and systems that make software delivery more dependable.
 
 ## How I work
 
-Five stages. The first four are specification; only the fifth is code.
+I define the problem and scope before implementation, give coding agents clear ownership and context, and verify the result through independent review and testing. Larger efforts may use parallel agents; smaller tasks stay small. I retain responsibility for integration and release decisions.
 
-1. **Grill the problem.** What is actually being asked for, and what happens if we do nothing. Most of what I cut gets cut here.
-2. **Write the master priority document.** One file a cold reader can run the next wave from.
-3. **Cut tickets.** The finding in the title, the receipts in the body.
-4. **Set the fence.** Which files each agent lane owns, and which shared files are serialised.
-5. **Dispatch waves, then review every one.** Nothing lands without a review pass.
+[How I work](https://brandonperfetti.com/how-i-work) · [Agent Working Agreements](https://github.com/brandonperfetti/agent-working-agreements)
 
-Four invariants keep it safe: **two-axis review** before acceptance (standards and spec) · a **capability guard** decides whether a lane runs attended or autonomously · **evidence labels** on every claim (measured, source, inferred) · **agents never merge**.
+## Engineering foundation
 
-The full write-up, including an audit of how I direct agents by one of my own agents, is at [brandonperfetti.com/how-i-work](https://brandonperfetti.com/how-i-work). The agreements themselves are public: [agent-working-agreements](https://github.com/brandonperfetti/agent-working-agreements).
-
-## What it produced
-
-One program is the clearest illustration: a fleet-hardening initiative around incremental static regeneration. Roughly 150 tickets and 426 files across a shared component package, the CMS, the portal and the tenant sites, first commit to fleet promotion in four weeks, in ten reviewed waves, with the fleet end-to-end suite green at every wave.
-
-The number I care about there is not 426. It is ten: the number of times the work stopped and got looked at before any of it reached a release branch.
-
-**Before that,** a decade of data integrations built the depth: helping build a React and GraphQL ingestion platform for 250+ MLS feeds and 10M+ records, SAML/JWT SSO across 100+ platforms, and a re-architecture that cut data-source integration time by 80%.
+My background spans product support, data integrations, and frontend platform engineering. That experience connects user needs with the systems behind them—from ingestion and single sign-on integrations to shared component libraries and multi-tenant applications.
 
 ## Featured work
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
 ### [Agent Working Agreements](https://github.com/brandonperfetti/agent-working-agreements)
 
-The harness itself: evidence labels, the two modes and the guard that picks between them, the git ritual, the stop-list. The changelog shows which rules changed after something bit.
+Reusable guidance for coding agents covering task scope, evidence, independent review, integration, and release ownership. A portable core, adapters for each agent client, step-by-step procedures, and installable git hooks.
 
-`Markdown` `Shell` `GitHub Actions`
+`Markdown` `Python` `Shell` `GitHub Actions`
 
-</td>
-<td valign="top" width="50%">
+### [Build](https://build.brandonperfetti.com)
 
-### [GitHub commit dashboard](https://github.brandonperfetti.com)
+A GitHub activity dashboard presenting contributions, merged pull requests, reviews, and releases with reporting windows and data-freshness context. The source is private; the dashboard is public.
 
-14 charts on PR throughput, cycle time, flow health and release cadence, read server-side from the GitHub API. Nobody asked me to build it. [Source](https://github.com/brandonperfetti/github-commit-dashboard).
+`Next.js` `React` `TypeScript` `Recharts` `Tailwind CSS`
 
-`Next.js 16` `React 19` `Recharts` `Tailwind v4` `Vitest`
+### [BP Portfolio](https://brandonperfetti.com)
 
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
+A production portfolio and content platform combining application development, reusable components, and CMS-driven publishing. [Source](https://github.com/brandonperfetti/bp-portfolio).
 
-### [brandonperfetti.com, the source](https://github.com/brandonperfetti/bp-portfolio)
-
-The site and its content platform: a block page-builder on Payload CMS, Storybook for the components, Vitest and Playwright in CI.
-
-`Next.js 16` `Payload CMS` `Supabase` `Clerk` `Storybook`
-
-</td>
-<td valign="top" width="50%">
+`Next.js` `Payload CMS` `TypeScript` `Storybook` `Vitest` `Playwright`
 
 ### [macOS Portfolio](https://macos.brandonperfetti.com)
 
-An interactive macOS-inspired portfolio: windows, a dock, a menu bar. What frontend craft looks like when the constraints are removed.
+An interactive, macOS-inspired portfolio with windows, a dock and a menu bar: a study in frontend interaction and state. [Source](https://github.com/brandonperfetti/macos-portfolio).
 
-`React` `TypeScript` `GSAP` `Zustand` `Tailwind CSS`
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-### [Top Timelines](https://toptimelines.com)
-
-Event timelines made simple for teams and organizations. A SaaS product built around clear information architecture and fast, intuitive UX.
-
-`Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL`
-
-</td>
-<td valign="top" width="50%">
-
-### [EMP Consultants](https://empconsultants.com)
-
-A modernized web presence for a forensic engineering firm. Accessibility-first, CMS-driven, and built for long-term maintainability.
-
-`Next.js` `TypeScript` `Tailwind CSS` `Headless CMS`
-
-</td>
-</tr>
-</table>
-
-## Latest articles
-
-- [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
-- [Deep work when your job is reviewing agent output](https://brandonperfetti.com/articles/deep-work-reviewing-agent-output) · Nov 2026
-- [An agent naming the next step is not an agent taking it](https://brandonperfetti.com/articles/an-agent-naming-the-next-step) · Nov 2026
-
-More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
-
-## Tech stack
-
-**Core**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-**AI-augmented engineering**
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
-![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
-![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat&logo=anthropic&logoColor=white)
-![AI SDK](https://img.shields.io/badge/AI_SDK-000000?style=flat&logo=vercel&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-000000?style=flat)
-![OpenClaw](https://img.shields.io/badge/OpenClaw-1F2937?style=flat)
-![CodeRabbit](https://img.shields.io/badge/CodeRabbit-FF570A?style=flat&logo=coderabbit&logoColor=white)
-
-**UI**
-
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat&logo=radixui&logoColor=white)
-![Headless UI](https://img.shields.io/badge/Headless_UI-66E3FF?style=flat&logo=headlessui&logoColor=black)
-![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat&logo=gsap&logoColor=black)
-![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat)
-![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=flat&logo=reactquery&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
-
-**Backend and data**
-
-![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=flat&logo=payloadcms&logoColor=white)
-![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=flat&logo=strapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat&logo=clerk&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
-
-**Testing**
-
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
-![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat&logo=testinglibrary&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
-![MSW](https://img.shields.io/badge/MSW-FF6A33?style=flat)
-
-**Delivery**
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Fly.io](https://img.shields.io/badge/Fly.io-24175B?style=flat&logo=flydotio&logoColor=white)
-
-## Certifications
+`React` `TypeScript` `Vite` `GSAP` `Zustand` `Tailwind CSS`
 
 <details>
-<summary>22 certificates in three groups (click to expand)</summary>
+<summary>More projects</summary>
+
+- [Top Timelines](https://toptimelines.com): event timelines for teams and organizations.
+- [EMP Consultants](https://empconsultants.com): an accessibility-first, CMS-driven site for a forensic engineering firm.
+- [GitHub commit dashboard](https://github.com/brandonperfetti/github-commit-dashboard): the earlier, open-source version of the activity dashboard.
+
+</details>
+
+## Skills
+
+**Software engineering:** TypeScript, JavaScript, React, Next.js, GraphQL
+
+**Agentic development:** Claude Code, Codex, MCP integrations, reusable skills, multi-agent workflows
+
+**Quality:** Vitest, Playwright, accessibility, independent review
+
+**Delivery and platform:** GitHub Actions, Vercel, CMS integrations
+
+## Selected professional development
+
+- **MEGA Developer**, MEGA.dev · Nov 2026. A four-week cohort program in agentic systems and software delivery.
+- [AI Coding Crash Course](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1790404889/bp-portfolio/certificates/certificate-ai-coding-crash-course_ng2utj.png), AIHero.dev · Sep 2026
+- [Claude Code for Real Engineers](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1775751727/bp-portfolio/certificates/certificate-claude-code-for-real-engineers-2026-04_ckhivl.png), AIHero.dev · Apr 2026
+- [Master the Model Context Protocol (MCP)](https://res.cloudinary.com/epic-web/image/upload/v1762115259/certificate/8414cfa5-7b49-4e55-a96a-086fa37d18a2/master-mcp.png), EpicAI.pro · Nov 2025
+
+<details>
+<summary>Other certificates</summary>
 
 #### AI and agentic engineering
 
 | Certificate | Issuer | Issued |
 | --- | --- | --- |
-| [AI Coding Crash Course](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1790404889/bp-portfolio/certificates/certificate-ai-coding-crash-course_ng2utj.png) | AIHero.dev | Sep 2026 |
 | [AI Coding for Real Engineers](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1790404903/bp-portfolio/certificates/certificate-ai-coding-for-real-engineers-m0k0w_vl68nz.png) | AIHero.dev | Jun 2026 |
-| [Claude Code for Real Engineers](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1775751727/bp-portfolio/certificates/certificate-claude-code-for-real-engineers-2026-04_ckhivl.png) | AIHero.dev | Apr 2026 |
 | [AI SDK v6 Crash Course](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1773507613/bp-portfolio/certificates/certificate-ai-sdk-v6-crash-course_qvdane.png) | AIHero.dev | Mar 2026 |
 | [Build Your Own AI Personal Assistant in TypeScript](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1767218650/bp-portfolio/certificates/certificate-build-your-own-ai-personal-assistant-in-typescript_xeycuc.png) | AIHero.dev | Dec 2025 |
-| [Master the Model Context Protocol (MCP)](https://res.cloudinary.com/epic-web/image/upload/v1762115259/certificate/8414cfa5-7b49-4e55-a96a-086fa37d18a2/master-mcp.png) | EpicAI.pro | Nov 2025 |
 
 #### Frontend and full-stack depth
 
@@ -210,49 +118,25 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 | [Design Thinking & People Skills for Accessibility](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1720111969/bp-portfolio/certificates/design_thinking_and_people_skills_for_accessibility_certificate_abp4v5.png) | testingaccessibility.com | Jul 2024 |
 | [Foundations of Accessibility](https://res.cloudinary.com/dgwdyrmsn/image/upload/v1719868110/bp-portfolio/certificates/accessibility_foundations_certificate_ekfgs6.png) | testingaccessibility.com | Jul 2024 |
 
-Each link opens the certificate itself. The full set is on [LinkedIn](https://www.linkedin.com/in/brandonperfetti/details/certifications/).
+Each link opens the certificate itself. The full list is on [LinkedIn](https://www.linkedin.com/in/brandonperfetti/details/certifications/).
 
 </details>
 
-## Completed courses
+## Latest articles
 
-<details>
-<summary>Courses completed, by platform (click to expand)</summary>
+- [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
+- [Deep work when your job is reviewing agent output](https://brandonperfetti.com/articles/deep-work-reviewing-agent-output) · Nov 2026
+- [An agent naming the next step is not an agent taking it](https://brandonperfetti.com/articles/an-agent-naming-the-next-step) · Nov 2026
 
-**AI Hero**
+More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
-- [AI Coding for Real Engineers](https://www.aihero.dev/) (cohort)
-- [Claude Code for Real Engineers](https://www.aihero.dev/)
-- [AI Coding Crash Course](https://www.aihero.dev/)
-- [AI SDK v6 Crash Course](https://www.aihero.dev/)
-- [Build Your Own AI Personal Assistant in TypeScript](https://www.aihero.dev/)
-
-**Epic Web and Epic AI**
-
-- [Epic Web](https://www.epicweb.dev/): full-stack foundations, forms, data modeling, authentication, testing, Figma to Tailwind
-- [Master the Model Context Protocol](https://www.epicai.pro/)
-- [Epic React](https://www.epicreact.dev/)
-- [Testing JavaScript](https://testingjavascript.com/)
-
-**Testing Accessibility**
-
-- [Testing Accessibility](https://testingaccessibility.com/): the six workshops, foundations through automated testing
-
-**JS Mastery and Shift Nudge**
-
-- [The Complete Next.js Testing Course](https://www.jsmastery.com/)
-- [Database Mastery: SQL to Prisma](https://www.jsmastery.com/)
-- [Interface Design](https://shiftnudge.com/)
-
-</details>
-
-## GitHub stats
+## GitHub activity
 
 **Recently merged**
 
+- **brandonperfetti**: [Record the integration profile on master and develop (#4)](https://github.com/brandonperfetti/brandonperfetti/pull/16) · Dec 2026
+- **brandonperfetti**: [Refresh the profile for senior agentic engineering (#11–#14)](https://github.com/brandonperfetti/brandonperfetti/pull/15) · Dec 2026
 - **agent-working-agreements**: [Release the Codex and OpenClaw follow-through guidance](https://github.com/brandonperfetti/agent-working-agreements/pull/349) · Dec 2026
-- **agent-working-agreements**: [docs(clients): advance ready authorized work (#347)](https://github.com/brandonperfetti/agent-working-agreements/pull/348) · Dec 2026
-- **bp-portfolio**: [Release v2026.12.04 — Dependency security updates](https://github.com/brandonperfetti/bp-portfolio/pull/547) · Dec 2026
 
 <details>
 <summary>View stats</summary>
@@ -270,19 +154,15 @@ The card is regenerated daily by [`index.js`](https://github.com/brandonperfetti
 
 </details>
 
-**Time spent this year**
-
-![Wakatime stats](https://github-readme-stats-navy-sigma-84.vercel.app/api/wakatime?username=@brandonperfetti&hide_title=true&hide_border=true&langs_count=5&bg_color=00000000&text_color=777)
-
 ## Connect
 
-If you are solving the same problem, I would like to compare notes.
+Building agent-enabled products, developer tools, or AI-augmented delivery systems? I’m interested in comparing notes and collaborating.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-brandonperfetti-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brandonperfetti)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-brandonperfetti-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/brandonperfetti)
 [![Portfolio](https://img.shields.io/badge/Portfolio-brandonperfetti.com-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://brandonperfetti.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-brandonperfetti-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/brandonperfetti)
+[![GitHub](https://img.shields.io/badge/GitHub-brandonperfetti-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brandonperfetti)
 [![X](https://img.shields.io/badge/brandonperfetti-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/brandonperfetti)
 
 </div>
