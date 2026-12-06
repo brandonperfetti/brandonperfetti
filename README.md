@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **brandonperfetti**: [content: link the MEGA Developer certificate](https://github.com/brandonperfetti/brandonperfetti/pull/18) · Dec 2026
 - **brandonperfetti**: [Release: profile refresh and branch protection record](https://github.com/brandonperfetti/brandonperfetti/pull/17) · Dec 2026
 - **brandonperfetti**: [Record the integration profile on master and develop (#4)](https://github.com/brandonperfetti/brandonperfetti/pull/16) · Dec 2026
-- **brandonperfetti**: [Refresh the profile for senior agentic engineering (#11–#14)](https://github.com/brandonperfetti/brandonperfetti/pull/15) · Dec 2026
 
 <details>
 <summary>View stats</summary>
