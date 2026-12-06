@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **brandonperfetti**: [Release: profile refresh and branch protection record](https://github.com/brandonperfetti/brandonperfetti/pull/17) · Dec 2026
 - **brandonperfetti**: [Record the integration profile on master and develop (#4)](https://github.com/brandonperfetti/brandonperfetti/pull/16) · Dec 2026
 - **brandonperfetti**: [Refresh the profile for senior agentic engineering (#11–#14)](https://github.com/brandonperfetti/brandonperfetti/pull/15) · Dec 2026
-- **agent-working-agreements**: [Release the Codex and OpenClaw follow-through guidance](https://github.com/brandonperfetti/agent-working-agreements/pull/349) · Dec 2026
 
 <details>
 <summary>View stats</summary>
