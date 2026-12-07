@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **brandonperfetti**: [content: link the MEGA Developer certificate](https://github.com/brandonperfetti/brandonperfetti/pull/18) · Dec 2026
-- **brandonperfetti**: [Release: profile refresh and branch protection record](https://github.com/brandonperfetti/brandonperfetti/pull/17) · Dec 2026
-- **brandonperfetti**: [Record the integration profile on master and develop (#4)](https://github.com/brandonperfetti/brandonperfetti/pull/16) · Dec 2026
+- **bp-portfolio**: [Release v2026.12.06 — Project technology labels](https://github.com/brandonperfetti/bp-portfolio/pull/557) · Dec 2026
+- **macos-portfolio**: [Replaces stale article links with current posts](https://github.com/brandonperfetti/macos-portfolio/pull/17) · Dec 2026
+- **bp-portfolio**: [Show linked technologies on project cards](https://github.com/brandonperfetti/bp-portfolio/pull/556) · Dec 2026
 
 <details>
 <summary>View stats</summary>
