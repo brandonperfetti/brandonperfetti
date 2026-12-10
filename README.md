@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [fix(media): give staging its own Blob store, and back up each database from its own (#548)](https://github.com/brandonperfetti/bp-portfolio/pull/572) · Dec 2026
-- **bp-portfolio**: [Release v2026.12.08.1 — Corvus follow-up questions](https://github.com/brandonperfetti/bp-portfolio/pull/564) · Dec 2026
-- **bp-portfolio**: [fix(corvus): ground a follow-up on the turn it refers back to](https://github.com/brandonperfetti/bp-portfolio/pull/562) · Dec 2026
+- **bp-portfolio**: [feat(projects): drafts, publish state and a unique, publish-locked slug](https://github.com/brandonperfetti/bp-portfolio/pull/586) · Dec 2026
+- **bp-portfolio**: [feat(api): serve the bpOS snapshot at /api/public/v1/snapshot](https://github.com/brandonperfetti/bp-portfolio/pull/583) · Dec 2026
+- **bp-portfolio**: [feat(cms): add case-study, repository and cover fields to Projects](https://github.com/brandonperfetti/bp-portfolio/pull/578) · Dec 2026
 
 <details>
 <summary>View stats</summary>
