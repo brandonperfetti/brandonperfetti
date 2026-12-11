@@ -124,9 +124,9 @@ Each link opens the certificate itself. The full list is on [LinkedIn](https://w
 
 ## Latest articles
 
+- [Verify access rules through your retrieval pipeline](https://brandonperfetti.com/articles/verify-access-rules-through-your-retrieval-pipeline) · Dec 2026
 - [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
 - [Deep work when your job is reviewing agent output](https://brandonperfetti.com/articles/deep-work-reviewing-agent-output) · Nov 2026
-- [An agent naming the next step is not an agent taking it](https://brandonperfetti.com/articles/an-agent-naming-the-next-step) · Nov 2026
 
 More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [feat(projects): drafts, publish state and a unique, publish-locked slug](https://github.com/brandonperfetti/bp-portfolio/pull/586) · Dec 2026
-- **bp-portfolio**: [feat(api): serve the bpOS snapshot at /api/public/v1/snapshot](https://github.com/brandonperfetti/bp-portfolio/pull/583) · Dec 2026
-- **bp-portfolio**: [feat(cms): add case-study, repository and cover fields to Projects](https://github.com/brandonperfetti/bp-portfolio/pull/578) · Dec 2026
+- **bp-portfolio**: [fix(metadata): use the Site Settings description on Home and About](https://github.com/brandonperfetti/bp-portfolio/pull/597) · Dec 2026
+- **bp-portfolio**: [fix(metadata): share the CMS description with RSS and bpOS](https://github.com/brandonperfetti/bp-portfolio/pull/595) · Dec 2026
+- **bp-portfolio**: [fix(deploy): migrate only in the staging and production builds](https://github.com/brandonperfetti/bp-portfolio/pull/589) · Dec 2026
 
 <details>
 <summary>View stats</summary>
