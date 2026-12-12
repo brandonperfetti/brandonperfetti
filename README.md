@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [fix(metadata): use the Site Settings description on Home and About](https://github.com/brandonperfetti/bp-portfolio/pull/597) · Dec 2026
-- **bp-portfolio**: [fix(metadata): share the CMS description with RSS and bpOS](https://github.com/brandonperfetti/bp-portfolio/pull/595) · Dec 2026
-- **bp-portfolio**: [fix(deploy): migrate only in the staging and production builds](https://github.com/brandonperfetti/bp-portfolio/pull/589) · Dec 2026
+- **bp-portfolio**: [Release v2026.12.11: project case studies, metadata and bpOS rebuilds](https://github.com/brandonperfetti/bp-portfolio/pull/600) · Dec 2026
+- **bp-portfolio**: [feat(projects): serve a project's case study at /projects/\<slug\>](https://github.com/brandonperfetti/bp-portfolio/pull/598) · Dec 2026
+- **bp-portfolio**: [fix(media): stop the check claiming another store serves a file it could not copy](https://github.com/brandonperfetti/bp-portfolio/pull/587) · Dec 2026
 
 <details>
 <summary>View stats</summary>
