@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [Release v2026.12.11: project case studies, metadata and bpOS rebuilds](https://github.com/brandonperfetti/bp-portfolio/pull/600) · Dec 2026
-- **bp-portfolio**: [feat(projects): serve a project's case study at /projects/\<slug\>](https://github.com/brandonperfetti/bp-portfolio/pull/598) · Dec 2026
-- **bp-portfolio**: [fix(media): stop the check claiming another store serves a file it could not copy](https://github.com/brandonperfetti/bp-portfolio/pull/587) · Dec 2026
+- **bp-portfolio**: [feat(corvus): support bpOS chat with a dedicated provider](https://github.com/brandonperfetti/bp-portfolio/pull/604) · Dec 2026
+- **bp-portfolio**: [fix(corvus): reuse Build data when changing chart format](https://github.com/brandonperfetti/bp-portfolio/pull/603) · Dec 2026
+- **bp-portfolio**: [fix(corvus): authenticate Portfolio staging to protected Build](https://github.com/brandonperfetti/bp-portfolio/pull/602) · Dec 2026
 
 <details>
 <summary>View stats</summary>
