@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **github-commit-dashboard**: [test: detect unrouted GitHub fetches](https://github.com/brandonperfetti/github-commit-dashboard/pull/10) · Dec 2026
+- **bp-portfolio**: [fix(corvus): use the native Build chart on Portfolio](https://github.com/brandonperfetti/bp-portfolio/pull/605) · Dec 2026
 - **bp-portfolio**: [feat(corvus): support bpOS chat with a dedicated provider](https://github.com/brandonperfetti/bp-portfolio/pull/604) · Dec 2026
-- **bp-portfolio**: [fix(corvus): reuse Build data when changing chart format](https://github.com/brandonperfetti/bp-portfolio/pull/603) · Dec 2026
-- **bp-portfolio**: [fix(corvus): authenticate Portfolio staging to protected Build](https://github.com/brandonperfetti/bp-portfolio/pull/602) · Dec 2026
 
 <details>
 <summary>View stats</summary>
