@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **github-commit-dashboard**: [test: detect unrouted GitHub fetches](https://github.com/brandonperfetti/github-commit-dashboard/pull/10) · Dec 2026
-- **bp-portfolio**: [fix(corvus): use the native Build chart on Portfolio](https://github.com/brandonperfetti/bp-portfolio/pull/605) · Dec 2026
-- **bp-portfolio**: [feat(corvus): support bpOS chat with a dedicated provider](https://github.com/brandonperfetti/bp-portfolio/pull/604) · Dec 2026
+- **bp-portfolio**: [feat(contact): let allowlisted bpOS origins post to /api/contact](https://github.com/brandonperfetti/bp-portfolio/pull/613) · Dec 2026
+- **bp-portfolio**: [chore: remove employer name from code, tests and docs](https://github.com/brandonperfetti/bp-portfolio/pull/612) · Dec 2026
+- **bp-portfolio**: [docs: point quoted commit IDs at the current history](https://github.com/brandonperfetti/bp-portfolio/pull/611) · Dec 2026
 
 <details>
 <summary>View stats</summary>
