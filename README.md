@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [feat(contact): let allowlisted bpOS origins post to /api/contact](https://github.com/brandonperfetti/bp-portfolio/pull/613) · Dec 2026
-- **bp-portfolio**: [chore: remove employer name from code, tests and docs](https://github.com/brandonperfetti/bp-portfolio/pull/612) · Dec 2026
-- **bp-portfolio**: [docs: point quoted commit IDs at the current history](https://github.com/brandonperfetti/bp-portfolio/pull/611) · Dec 2026
+- **bp-portfolio**: [Release v2026.12.16 — Corvus hybrid retrieval, Build chart duplicates, focus restore, Corvus tab icon](https://github.com/brandonperfetti/bp-portfolio/pull/618) · Dec 2026
+- **bp-portfolio**: [feat(corvus): give /corvus its own tab icon, the Corvus mark](https://github.com/brandonperfetti/bp-portfolio/pull/621) · Dec 2026
+- **bp-portfolio**: [fix(observability): drop Clerk script-load failures from Sentry errors](https://github.com/brandonperfetti/bp-portfolio/pull/620) · Dec 2026
 
 <details>
 <summary>View stats</summary>
