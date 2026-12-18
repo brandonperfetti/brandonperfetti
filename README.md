@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [Release v2026.12.16 — Corvus hybrid retrieval, Build chart duplicates, focus restore, Corvus tab icon](https://github.com/brandonperfetti/bp-portfolio/pull/618) · Dec 2026
-- **bp-portfolio**: [feat(corvus): give /corvus its own tab icon, the Corvus mark](https://github.com/brandonperfetti/bp-portfolio/pull/621) · Dec 2026
-- **bp-portfolio**: [fix(observability): drop Clerk script-load failures from Sentry errors](https://github.com/brandonperfetti/bp-portfolio/pull/620) · Dec 2026
+- **bp-portfolio**: [fix(corvus): drop rehype-harden from replies and render images as alt text](https://github.com/brandonperfetti/bp-portfolio/pull/627) · Dec 2026
+- **bp-portfolio**: [fix(observability): drop an email link scanner's rejection from Sentry](https://github.com/brandonperfetti/bp-portfolio/pull/624) · Dec 2026
+- **bp-portfolio**: [feat(ai): keep bpOS Corvus replies to the Markdown bpOS renders](https://github.com/brandonperfetti/bp-portfolio/pull/623) · Dec 2026
 
 <details>
 <summary>View stats</summary>
