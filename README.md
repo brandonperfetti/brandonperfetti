@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **agent-working-agreements**: [fix(openclaw): know the case-study draft save as a second content write](https://github.com/brandonperfetti/agent-working-agreements/pull/354) · Dec 2026
 - **bp-portfolio**: [Release v2026.12.18 — Corvus reply links and images, bpOS reply format, Sentry scanner filter](https://github.com/brandonperfetti/bp-portfolio/pull/629) · Dec 2026
 - **bp-portfolio**: [feat(ai): extend the bpOS reply line to links, lists and images](https://github.com/brandonperfetti/bp-portfolio/pull/628) · Dec 2026
-- **bp-portfolio**: [fix(corvus): drop rehype-harden from replies and render images as alt text](https://github.com/brandonperfetti/bp-portfolio/pull/627) · Dec 2026
 
 <details>
 <summary>View stats</summary>
