@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **agent-working-agreements**: [fix(openclaw): know the case-study draft save as a second content write](https://github.com/brandonperfetti/agent-working-agreements/pull/354) · Dec 2026
-- **bp-portfolio**: [Release v2026.12.18 — Corvus reply links and images, bpOS reply format, Sentry scanner filter](https://github.com/brandonperfetti/bp-portfolio/pull/629) · Dec 2026
-- **bp-portfolio**: [feat(ai): extend the bpOS reply line to links, lists and images](https://github.com/brandonperfetti/bp-portfolio/pull/628) · Dec 2026
+- **bp-portfolio**: [fix(reader-lab): let prepare publish Postgres on another port](https://github.com/brandonperfetti/bp-portfolio/pull/637) · Dec 2026
+- **bp-portfolio**: [Release v2026.12.20 — related articles, Work History role page, Corvus eval fixtures](https://github.com/brandonperfetti/bp-portfolio/pull/635) · Dec 2026
+- **bp-portfolio**: [feat(work-history): let two rows cite one role page (rolePage)](https://github.com/brandonperfetti/bp-portfolio/pull/632) · Dec 2026
 
 <details>
 <summary>View stats</summary>
