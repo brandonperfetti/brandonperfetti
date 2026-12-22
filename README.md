@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [fix(reader-lab): let prepare publish Postgres on another port](https://github.com/brandonperfetti/bp-portfolio/pull/637) · Dec 2026
-- **bp-portfolio**: [Release v2026.12.20 — related articles, Work History role page, Corvus eval fixtures](https://github.com/brandonperfetti/bp-portfolio/pull/635) · Dec 2026
-- **bp-portfolio**: [feat(work-history): let two rows cite one role page (rolePage)](https://github.com/brandonperfetti/bp-portfolio/pull/632) · Dec 2026
+- **bp-portfolio**: [Let Payload MCP editors ingest covers with their API keys](https://github.com/brandonperfetti/bp-portfolio/pull/644) · Dec 2026
+- **bp-portfolio**: [Release v2026.12.21 — migration rollbacks, reader-lab port, About eval fixture](https://github.com/brandonperfetti/bp-portfolio/pull/640) · Dec 2026
+- **bp-portfolio**: [fix(migrations): drop referencing foreign keys before CASCADE in down](https://github.com/brandonperfetti/bp-portfolio/pull/639) · Dec 2026
 
 <details>
 <summary>View stats</summary>
