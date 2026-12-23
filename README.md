@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **bp-portfolio**: [Release v2026.12.22](https://github.com/brandonperfetti/bp-portfolio/pull/645) · Dec 2026
+- **github-commit-dashboard**: [Harden empty contribution activity handling](https://github.com/brandonperfetti/github-commit-dashboard/pull/11) · Dec 2026
 - **bp-portfolio**: [Let Payload MCP editors ingest covers with their API keys](https://github.com/brandonperfetti/bp-portfolio/pull/644) · Dec 2026
-- **bp-portfolio**: [Release v2026.12.21 — migration rollbacks, reader-lab port, About eval fixture](https://github.com/brandonperfetti/bp-portfolio/pull/640) · Dec 2026
-- **bp-portfolio**: [fix(migrations): drop referencing foreign keys before CASCADE in down](https://github.com/brandonperfetti/bp-portfolio/pull/639) · Dec 2026
 
 <details>
 <summary>View stats</summary>
