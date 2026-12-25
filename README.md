@@ -124,9 +124,9 @@ Each link opens the certificate itself. The full list is on [LinkedIn](https://w
 
 ## Latest articles
 
+- [Test React package exports in a Next.js server consumer](https://brandonperfetti.com/articles/test-react-package-exports-nextjs) · Dec 2026
 - [Verify access rules through your retrieval pipeline](https://brandonperfetti.com/articles/verify-access-rules-through-your-retrieval-pipeline) · Dec 2026
 - [What a Failed Upgrade Taught Us About Running an Agent Team](https://brandonperfetti.com/articles/failed-upgrade-running-agent-team) · Nov 2026
-- [Deep work when your job is reviewing agent output](https://brandonperfetti.com/articles/deep-work-reviewing-agent-output) · Nov 2026
 
 More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **bp-portfolio**: [Record the React package exports article cover](https://github.com/brandonperfetti/bp-portfolio/pull/646) · Dec 2026
 - **bp-portfolio**: [Release v2026.12.22](https://github.com/brandonperfetti/bp-portfolio/pull/645) · Dec 2026
 - **github-commit-dashboard**: [Harden empty contribution activity handling](https://github.com/brandonperfetti/github-commit-dashboard/pull/11) · Dec 2026
-- **bp-portfolio**: [Let Payload MCP editors ingest covers with their API keys](https://github.com/brandonperfetti/bp-portfolio/pull/644) · Dec 2026
 
 <details>
 <summary>View stats</summary>
