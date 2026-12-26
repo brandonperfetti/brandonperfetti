@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **bp-portfolio**: [Release v2026.12.25 — restrict media ingest to the Portfolio Cloudinary account](https://github.com/brandonperfetti/bp-portfolio/pull/648) · Dec 2026
+- **bp-portfolio**: [Restrict media ingest to the Portfolio Cloudinary account](https://github.com/brandonperfetti/bp-portfolio/pull/647) · Dec 2026
 - **bp-portfolio**: [Record the React package exports article cover](https://github.com/brandonperfetti/bp-portfolio/pull/646) · Dec 2026
-- **bp-portfolio**: [Release v2026.12.22](https://github.com/brandonperfetti/bp-portfolio/pull/645) · Dec 2026
-- **github-commit-dashboard**: [Harden empty contribution activity handling](https://github.com/brandonperfetti/github-commit-dashboard/pull/11) · Dec 2026
 
 <details>
 <summary>View stats</summary>
