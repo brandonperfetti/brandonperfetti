@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
-- **bp-portfolio**: [Release v2026.12.25 — restrict media ingest to the Portfolio Cloudinary account](https://github.com/brandonperfetti/bp-portfolio/pull/648) · Dec 2026
-- **bp-portfolio**: [Restrict media ingest to the Portfolio Cloudinary account](https://github.com/brandonperfetti/bp-portfolio/pull/647) · Dec 2026
-- **bp-portfolio**: [Record the React package exports article cover](https://github.com/brandonperfetti/bp-portfolio/pull/646) · Dec 2026
+- **agent-working-agreements**: [fix(hooks): match T3's merge tool by the name Codex gives it (#359)](https://github.com/brandonperfetti/agent-working-agreements/pull/361) · Dec 2026
+- **macos-portfolio**: [Redirect macos.brandonperfetti.com to bpOS](https://github.com/brandonperfetti/macos-portfolio/pull/18) · Dec 2026
+- **agent-working-agreements**: [feat(hooks): guard T3's merge tool in Codex sessions (#359)](https://github.com/brandonperfetti/agent-working-agreements/pull/360) · Dec 2026
 
 <details>
 <summary>View stats</summary>
