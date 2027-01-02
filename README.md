@@ -134,9 +134,9 @@ More at [brandonperfetti.com/articles](https://brandonperfetti.com/articles).
 
 **Recently merged**
 
+- **agent-working-agreements**: [docs(procedures): allow one checked worktree sweeper (#362)](https://github.com/brandonperfetti/agent-working-agreements/pull/363) · Jan 2027
+- **bp-portfolio**: [Release v2027.01.01 — React 19.3.1, advisories, bpOS deploy for every collection, media-backup prune](https://github.com/brandonperfetti/bp-portfolio/pull/661) · Jan 2027
 - **bp-portfolio**: [feat(media-backup): prune a changed file's copies together](https://github.com/brandonperfetti/bp-portfolio/pull/659) · Dec 2026
-- **agent-working-agreements**: [fix(hooks): match T3's merge tool by the name Codex gives it (#359)](https://github.com/brandonperfetti/agent-working-agreements/pull/361) · Dec 2026
-- **macos-portfolio**: [Redirect macos.brandonperfetti.com to bpOS](https://github.com/brandonperfetti/macos-portfolio/pull/18) · Dec 2026
 
 <details>
 <summary>View stats</summary>
